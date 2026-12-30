@@ -42,5 +42,6 @@ std::size_t readOrders(const std::string& filename, Order* orders, const std::si
 
 double sumOrder(const Order* order){
     if(order == nullptr) return 0.0;
- //   double sum = static_cast<double>(order.items) * static_cast<double>(order.cost);
+    double sum = static_cast<double>(order->items) * static_cast<double>(order->cost);
+    return sum;
 }
